@@ -1,23 +1,23 @@
 # whoami
-i'm fundiman (some people also know me as abdullah bhatti), i'm a developer from pakistan who loves flask backend development with python (i'm now actually obsessed with C++ for some reason) and does a lot of other cool things!
+I'm fundiman (some people also know me as abdullah bhatti), I'm a developer from Pakistan who loves Flask backend development with python (I'm now actually obsessed with C++ for some reason) and does a lot of other cool things!
 > [!NOTE]
 > kindly refer to me as fundiman (or fundi for short), i do not like being called by my real name (unless you're talking to me irl)! the reason why i included my real name is because my family sometimes have trouble finding me.
 > git commits might refer to me as "Abdullah Bhatti (Fundiman)"—that's my fault and now future commits will refer to me as "fundiman".
-> actually, I should probably be honest — ChatGPT told  me to put my real name and  had no concept of internet safety so now I'm embrassed and want everyone to not use my IRL name when talking to me online >_<
+> actually, I should probably be honest — ChatGPT told little me to put my real name and since I had no concept of internet safety, I did and now I'm embrassed and want everyone to not use my IRL name when talking to me online >_<
 
 > [!CAUTION]
-> I'll execute you if you intentionally use my real name to ragebait me or smth ;-;
+> I'll execute you if you intentionally use my real name to ragebait me or smth + and/or violate my project license(s) infront of me ;-;
 
 ## my hardware
 
-it's a hp pavilion x360 14-ek1000ne with;
+My daily driver is a hp pavilion x360 14-ek1000ne with;
 
 - Intel i7 13th gen
 - Intel iris x graphics
 - 16 GB DDR4-3200 MHz RAM
-- 1 tb ssd m.2 nvme
+- 1 tb ssd m.2 nvme (101% used; -1% free)
 
-## list of tools i use
+## tools I mainly use
 
 <table>
   <tr>
@@ -57,5 +57,5 @@ it's a hp pavilion x360 14-ek1000ne with;
 - 17662C1A702684F9807932545CD5EAFE3955F9F897FC0646353B6856C53F84471B6287C11A04 (qtox id, somewhat active)
 - [@fundimandev](https://x.com/fundimandev) (my twitter, or should I say, X account)
 - [@fundiman@mastodon.social](https://mastodon.social/@fundiman) (will be active next century)
-- what other methods of contacts could you need? i think the above is enough for ya!
+- what other methods of contacts could you need? i think the above is enough for ya! if you see someone with my username on a platform that isn't listed here, DM me and I'll verify if it's me.
 </p>
