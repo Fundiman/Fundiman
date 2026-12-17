@@ -1,5 +1,5 @@
-# whoami
-I'm fundiman (some people also know me as abdullah bhatti), I'm a developer from Pakistan who loves Flask backend development with python (I'm now actually obsessed with C++ for some reason) and does a lot of other cool things!
+# `$ whoami`
+I'm fundiman (some people also know me as Abdullah Bhatti), I'm a developer from Pakistan who loves backend development with Python (I'm now actually obsessed with C++ for some reason) and does a lot of other cool things!
 > [!NOTE]
 > kindly refer to me as fundiman (or fundi for short), i do not like being called by my real name (unless you're talking to me irl)! the reason why i included my real name is because my family sometimes have trouble finding me.
 > git commits might refer to me as "Abdullah Bhatti (Fundiman)"—that's my fault and now future commits will refer to me as "fundiman".
@@ -8,14 +8,15 @@ I'm fundiman (some people also know me as abdullah bhatti), I'm a developer from
 > [!CAUTION]
 > I'll execute you if you intentionally use my real name to ragebait me or smth + and/or violate my project license(s) infront of me ;-;
 
-## my hardware
+## hardware
 
-My daily driver is a hp pavilion x360 14-ek1000ne with;
-
+My daily driver is a HP Pavilion x360 14-ek1000ne with:
 - Intel i7 13th gen
-- Intel iris x graphics
+- Intel Iris Xe Graphics
 - 16 GB DDR4-3200 MHz RAM
-- 1 tb ssd m.2 nvme (101% used; -1% free)
+- 1 TB SSD M.2 NVME (101% used; -1% free)
+
+Thinking of getting a new one, since I now realized how useless touch and fingerprint can be — better CPU, backwards compat, and more RAM+disk matter to me more now.
 
 ## tools I mainly use
 
@@ -39,7 +40,7 @@ My daily driver is a hp pavilion x360 14-ek1000ne with;
 </table>
 
 ---
-## my developer stats
+## developer stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Fundiman&show_icons=true&theme=github_dark&hide_title=true&hide_border=true&icon_color=79ff97" alt="GitHub Stats" width="300" style="margin-right:30px;" />
@@ -48,7 +49,7 @@ My daily driver is a hp pavilion x360 14-ek1000ne with;
   <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=3550&api_domain=hackatime.hackclub.com&theme=transparent&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8" alt="HackClub HackaTime Stats" width="300" style="margin-right:30px;" />
   <img src="https://noskid.today/badge/470x200?repo=Fundiman/Fundiman&cache=true" alt="NoSkid Verification" width="300" />
 
-## my contact information
+## contact information
 - abdullahbhatti0890@gmail.com (main email, usually active on it)
 - fundiman.dev@gmail.com (work email + alt, not really active that much on it)
 - abdullahbhatti0980@outlook.com (second email + never active on it)
